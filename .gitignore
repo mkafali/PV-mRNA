@@ -1,0 +1,14 @@
+
+*.tar.gz
+*.soft.gz
+*.gz
+*.zip
+*.tar
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
